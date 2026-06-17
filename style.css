@@ -1,0 +1,84 @@
+/* ===== STYLE DASAR ===== */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #1e1e1e, #3c3c3c);
+    color: white;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+.judul {
+    margin-top: 30px;
+    font-size: 40px;
+    letter-spacing: 2px;
+    font-weight: bold;
+    text-shadow: 0 0 10px #ffa600;
+}
+
+/* ===== DISPLAY (PLAYER & BOT) ===== */
+.display {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    margin-top: 40px;
+}
+
+.inline {
+    background: #2a2a2a;
+    padding: 25px;
+    border-radius: 20px;
+    width: 260px;
+    box-shadow: 0 0 15px rgba(255, 166, 0, 0.4);
+}
+
+.inline h2 {
+    margin-bottom: 10px;
+}
+
+/* ===== GAMBAR PILIHAN PLAYER ===== */
+#hasil-user img,
+#hasil-komputer-img img {
+    border-radius: 15px;
+    border: 3px solid #ffa600;
+}
+
+/* ===== TOMBOL PILIHAN ===== */
+#pilihan {
+    margin-top: 15px;
+}
+
+#pilihan button {
+    background: #ffa600;
+    border: none;
+    padding: 8px;
+    margin: 5px;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#pilihan button:hover {
+    transform: scale(1.2);
+    box-shadow: 0 0 10px #ffa600;
+}
+
+#pilihan img {
+    border-radius: 10px;
+}
+
+/* ===== HASIL ===== */
+#hasil {
+    margin-top: 40px;
+    font-size: 45px;
+    font-weight: bold;
+    text-shadow: 0 0 15px white;
+}
+
+/* ===== RESPONSIVE MOBILE ===== */
+@media (max-width: 700px) {
+    .display {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
